@@ -9,7 +9,7 @@
   const KO = window.I18N_KO || {};
   const TITLES = window.I18N_KO_TITLES || {};
   const STORE = 'skyyoo-lang';
-  const SEL = 'p,h1,h2,h3,h4,li,a,figcaption,th,td,summary,small,b,strong,span,button,cite,em';
+  const SEL = 'p,h1,h2,h3,h4,li,a,figcaption,th,td,summary,small,b,strong,span,button,cite,em,dt,dd';
   const INLINE = new Set(['BR', 'EM', 'I', 'STRONG', 'B']);
   const KEEP = new Set(['svg', 'IMG']);
   const original = new Map(); // element → original innerHTML

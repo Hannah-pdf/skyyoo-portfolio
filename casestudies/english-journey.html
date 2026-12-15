@@ -1,0 +1,350 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>English Journey — SKY YOO</title>
+  <meta name="description" content="English Journey — a personal English learning service I planned, designed, built and keep improving.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=Space+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <link rel="stylesheet" href="../assets/css/pearl.css">
+  <link rel="icon" href="../assets/img/common/logo.svg" type="image/svg+xml">
+</head>
+<body class="case">
+  <header class="site-header">
+    <div class="site-header__inner">
+      <a class="logo" href="../index.html" aria-label="SKY YOO home"><img src="../assets/img/common/logo.svg" alt="" width="30" height="30"><span>SKY YOO</span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html" aria-current="page">Case Studies</a>
+        <a href="../work.html">Work</a>
+        <a href="../about.html">About</a>
+        <a href="../contact.html">Contact</a>
+      </nav>
+      <a class="pill pill--dark header-cta" href="../assets/resume/Haneul_Yoo_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+      <button class="menu-btn" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <nav class="cs-side" aria-label="Sections">
+    <a href="#overview">Overview</a><a href="#background">Background</a><a href="#problem">Problem</a><a href="#goal">Design Goal</a>
+    <a href="#solution">Solution</a><a href="#iteration">Iteration</a><a href="#launch">Launch</a><a href="#other">Other Projects</a>
+  </nav>
+
+  <main class="cs">
+    <!-- HERO -->
+    <section class="cs-hero" id="overview">
+      <div class="cs-hero__top">
+        <img class="reveal" src="../assets/img/english-journey/ej-hero.png" alt="English Journey on two phones: study home and the 60 Days Challenge grammar step">
+        <div class="reveal">
+          <h1 class="cs-title">English Journey</h1>
+          <p class="cs-tagline">Designing a Better Way to Learn English Every Day</p>
+          <p class="cs-summary">A personal English learning service I planned, designed, built and deployed myself. Grammar notes, writing, correction, shadowing, idioms and review used to live in different places — I brought them into one daily flow, and keep improving it by studying with it every day.</p>
+          <div class="btns">
+            <a class="btn-outline" href="https://hannah-pdf.github.io/english-study/" target="_blank" rel="noopener">Live Demo</a>
+            <a class="btn-outline" href="https://github.com/Hannah-pdf/english-study" target="_blank" rel="noopener">GitHub</a>
+          </div>
+        </div>
+      </div>
+      <div class="cs-meta reveal">
+        <div><h4>Category</h4><ul><li>EdTech</li><li>Personal Project</li></ul></div>
+        <div><h4>My Role</h4><ul><li>Product Planning</li><li>UX/UI Design</li><li>AI-assisted Development</li><li>Deployment &amp; Iteration</li></ul></div>
+        <div><h4>Tool</h4><ul><li>HTML · CSS · JavaScript</li><li>GitHub Pages (PWA)</li><li>Gemini API (optional)</li><li>AI coding assistant</li></ul></div>
+        <div><h4>Project Context</h4><ul><li>Period: Nov 2026 – Present</li><li>End-to-End, solo (100%)</li></ul></div>
+      </div>
+    </section>
+
+    <!-- 1. OVERVIEW -->
+    <div class="cs-bar"><h2>1. Overview</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">1-1. Project Overview</p>
+        <h3 class="cs-h">From planning to a live service — then improved by daily use.</h3>
+        <p class="cs-p">Unlike my other case studies, which end at a prototype, English Journey is a real service. I defined the problem from my own study routine, designed the flow and screens, built it with an AI coding assistant, deployed it on GitHub Pages, and changed it whenever studying with it showed me something wasn’t working.</p>
+      </div>
+      <div class="ej-stats reveal">
+        <div><strong>60</strong><span>day A/B challenge</span></div>
+        <div><strong>9</strong><span>grammar topics</span></div>
+        <div><strong>29</strong><span>grammar chapters in H-class notes</span></div>
+        <div><strong>75</strong><span>commits since Nov 26, 2026</span></div>
+      </div>
+      <figure class="fig reveal">
+        <div class="row ej-phones">
+          <img src="../assets/img/english-journey/ej-home.png" width="300" alt="Home screen with study cards">
+          <img src="../assets/img/english-journey/ej-grammar.png" width="300" alt="60 Days Challenge, step 1 grammar">
+          <img src="../assets/img/english-journey/ej-hclass.png" width="300" alt="H-class grammar notes chapter list">
+        </div>
+        <figcaption>Home · 60 Days Challenge · H-class grammar notes (live service screens)</figcaption>
+      </figure>
+    </div>
+
+    <!-- 2. BACKGROUND -->
+    <div class="cs-bar" id="background"><h2>2. Background</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">2-1. Background</p>
+        <h3 class="cs-h">Studying English meant juggling too many places.</h3>
+        <p class="cs-p">When I started studying English seriously, my materials were scattered: 148 pages of handwritten tutoring notes, writing practice, corrections from a chat AI, videos on YouTube, and records of what I had studied. Every day began with the same chores — deciding what to study, finding the material, moving sentences between tools.</p>
+      </div>
+      <figure class="fig reveal">
+        <div class="ej-scatter">
+          <div><b>Grammar</b><span>Handwritten tutoring notes</span></div>
+          <div><b>Writing</b><span>Practice sentences</span></div>
+          <div><b>Correction</b><span>Copy &amp; paste into a chat AI</span></div>
+          <div><b>Shadowing</b><span>Searching YouTube for videos</span></div>
+          <div><b>Records</b><span>Kept nowhere in one place</span></div>
+        </div>
+        <figcaption>Where each part of my study lived before English Journey</figcaption>
+      </figure>
+      <div class="dark-band">
+        <div class="cs-block reveal">
+          <p class="cs-label">2-2. Designer’s Note</p>
+          <h3 class="cs-h"><em>I spent more time preparing to study —</em> than actually studying.</h3>
+        </div>
+      </div>
+    </div>
+
+    <!-- 3. PROBLEM -->
+    <div class="cs-bar" id="problem"><h2>3. Problem Definition</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">3-1. Problem Definition</p>
+        <h3 class="cs-h">The problem wasn’t motivation — it was the friction around studying.</h3>
+        <p class="cs-p">Looking back at my own routine, five points of friction kept a daily habit from forming.</p>
+      </div>
+      <div class="ej-cards reveal">
+        <div class="card"><b>01</b><h4>Deciding what to study</h4><p>Every day started with choosing a topic and a type of practice.</p></div>
+        <div class="card"><b>02</b><h4>Scattered materials</h4><p>Notes, prompts, corrections and videos lived on different platforms.</p></div>
+        <div class="card"><b>03</b><h4>Learning and review disconnected</h4><p>What I wrote one day wasn’t naturally picked up the next.</p></div>
+        <div class="card"><b>04</b><h4>Back-and-forth screens</h4><p>Correction and shadowing meant switching tools for every sentence.</p></div>
+        <div class="card"><b>05</b><h4>Progress hard to see</h4><p>There was no single place showing where I was in the routine.</p></div>
+      </div>
+      <div class="hmw reveal">
+        <p class="cs-label">How might we</p>
+        <p>How might we make every study day start right away — and flow from learning to review without leaving one service?</p>
+      </div>
+    </div>
+
+    <!-- 4. GOAL -->
+    <div class="cs-bar" id="goal"><h2>4. Design Goal</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">4-1. Design Goal</p>
+        <h3 class="cs-h">Four goals for a routine that lasts.</h3>
+      </div>
+      <div class="ej-goals reveal">
+        <div><b>Goal 1</b><h4>Minimal preparation</h4><p>Open the app and today’s study is already set.</p></div>
+        <div><b>Goal 2</b><h4>A consistent routine</h4><p>The same steps every day, in the same order.</p></div>
+        <div><b>Goal 3</b><h4>Learning connected to review</h4><p>One flow from grammar to writing, correction and review.</p></div>
+        <div><b>Goal 4</b><h4>An interface that keeps you going</h4><p>Clear steps, progress and a single next action.</p></div>
+      </div>
+    </div>
+
+    <!-- 5. SOLUTION -->
+    <div class="cs-bar" id="solution"><h2>5. Solution</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">5-1. User Flow</p>
+        <h3 class="cs-h">One daily flow, built around a 60-day challenge.</h3>
+        <p class="cs-p">The 60 Days Challenge structures the routine: odd days (A) learn a new grammar point with ten writing prompts, even days (B) review it with new prompts. Each day moves through five steps, and the correction result feeds the next steps.</p>
+      </div>
+      <figure class="fig reveal">
+        <ol class="ej-flow">
+          <li><b>Today</b><strong>Day set by date</strong><span>A · learn / B · review</span></li>
+          <li><b>Step 1</b><strong>Grammar</strong><span>Rule and formula of the day</span></li>
+          <li><b>Step 2</b><strong>Writing</strong><span>Ten prompts, then one batch correction</span></li>
+          <li><b>Step 3</b><strong>Shadowing</strong><span>Corrected sentences in real videos</span></li>
+          <li><b>Step 4</b><strong>Idioms</strong><span>Vocabulary cards for the day</span></li>
+          <li><b>Step 5</b><strong>Review</strong><span>Record today’s review</span></li>
+        </ol>
+        <figcaption>The 60 Days Challenge flow in the live service</figcaption>
+      </figure>
+
+      <div class="feature reveal">
+        <img class="feature__media" src="../assets/img/english-journey/ej-home.png" alt="Home screen with the 60 Days Challenge card first">
+        <div>
+          <p class="cs-label">5-2. Main Feature</p>
+          <h3 class="cs-h">One home for every kind of study</h3>
+          <p class="cs-p">The home screen gathers the 60 Days Challenge, H-class grammar notes from my tutoring sessions (29 chapters), TOEIC notes and a speaking section that is still in preparation. The daily challenge sits first, so the most frequent task is one tap away. It works offline and can be added to the phone’s home screen.</p>
+        </div>
+      </div>
+      <div class="feature feature--flip reveal">
+        <img class="feature__media" src="../assets/img/english-journey/ej-grammar.png" alt="Grammar step with study day, Seoul date and grammar topic list">
+        <div>
+          <p class="cs-label">5-3. Main Feature</p>
+          <h3 class="cs-h">Today’s study, decided by the date</h3>
+          <p class="cs-p">Set a start date once and the challenge opens on today’s Day, based on the Seoul date. A days let you pick one of nine grammar topics; B days take over the grammar from the day before, so learning and review stay paired.</p>
+        </div>
+      </div>
+      <div class="feature reveal">
+        <img class="feature__media" src="../assets/img/english-journey/ej-feedback.png" alt="Correction results showing my sentence, the answer and the reason">
+        <div>
+          <p class="cs-label">5-4. Main Feature</p>
+          <h3 class="cs-h">Write all ten, correct once</h3>
+          <p class="cs-p">All ten prompts are listed on one screen. After writing, one button sends every sentence for correction, and the results gather in a separate review step: my sentence, the corrected sentence, a natural alternative and the reason in Korean.</p>
+          <p class="cs-p">AI correction runs on the Gemini API with a personal key the learner connects. Without a key, the app shows reference answers labeled “not AI correction”, as in this screen.</p>
+        </div>
+      </div>
+      <div class="feature feature--flip reveal">
+        <img class="feature__media" src="../assets/img/english-journey/ej-shadow.png" alt="Shadowing step showing a corrected sentence and real video practice">
+        <div>
+          <p class="cs-label">5-5. Main Feature</p>
+          <h3 class="cs-h">Shadow your own sentences in real speech</h3>
+          <p class="cs-p">The corrected sentences flow straight into shadowing. One by one, each sentence is matched with real spoken English from YouGlish, so you practice the sentence you just wrote — not a random clip.</p>
+        </div>
+      </div>
+      <figure class="fig reveal">
+        <div class="row ej-phones">
+          <img src="../assets/img/english-journey/ej-vocab.png" width="300" alt="Idioms step with vocabulary cards">
+          <img src="../assets/img/english-journey/ej-review.png" width="300" alt="Review step with a button to record today’s review">
+        </div>
+        <figcaption>5-6. Idioms and review close the day’s routine.</figcaption>
+      </figure>
+      <div class="note reveal">
+        <p class="tag">DESIGNER’S NOTE</p>
+        <h4>What’s private stays private</h4>
+        <p>The service also has Daily Conversation and English Diary pages for my own study records. They hold personal writing, so they are locked behind a local password in the app and are not shown in this case study. Study data is saved in the browser, not on a server.</p>
+      </div>
+    </div>
+
+    <!-- 6. ITERATION -->
+    <div class="cs-bar" id="iteration"><h2>6. Design Iteration</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">6-0. Improving by Using</p>
+        <h3 class="cs-h">I studied with it every day — and fixed what got in the way.</h3>
+        <p class="cs-p">Each change below started from a moment of friction in my own study. The before screens are from earlier versions of the service, taken from the project’s Git history.</p>
+      </div>
+
+      <!-- Case 1 -->
+      <div class="cs-block reveal">
+        <p class="cs-label">6-1. Case 01 · Dec 9, 2026</p>
+        <h3 class="cs-h">From picking a day every time — to a schedule that follows the date.</h3>
+      </div>
+      <div class="ej-case reveal">
+        <div class="ej-case__shot"><span class="tag">BEFORE</span><img src="../assets/img/english-journey/ej-before-ab.png" alt="Earlier version: study day chosen manually from a list"></div>
+        <div class="ej-case__shot"><span class="tag tag--green">AFTER</span><img src="../assets/img/english-journey/ej-grammar.png" alt="Current version: Seoul date and challenge start date"></div>
+        <dl class="ej-case__notes">
+          <div><dt>Problem found</dt><dd>I had to pick the study day from a list of 60 and choose the grammar again each day. On B days it was easy to lose which grammar the A day had used.</dd></div>
+          <div><dt>Direction</dt><dd>Set the start date once and calculate today’s Day from the Seoul date. B days inherit the previous A day’s grammar automatically, with a “Today” shortcut.</dd></div>
+          <div><dt>Expected effect</dt><dd>No daily decision before studying, and every A/B pair stays connected.</dd></div>
+        </dl>
+      </div>
+
+      <!-- Case 2 -->
+      <div class="cs-block reveal">
+        <p class="cs-label">6-2. Case 02 · Dec 15, 2026</p>
+        <h3 class="cs-h">From correcting each sentence — to writing all ten, then correcting once.</h3>
+      </div>
+      <div class="ej-case reveal">
+        <div class="ej-case__shot"><span class="tag">BEFORE</span><img src="../assets/img/english-journey/ej-before-check.png" alt="Earlier version: one prompt at a time with a correction button"></div>
+        <div class="ej-case__shot"><span class="tag tag--green">AFTER</span><img src="../assets/img/english-journey/ej-batch.png" alt="Current version: a single button to correct all written sentences"></div>
+        <dl class="ej-case__notes">
+          <div><dt>Problem found</dt><dd>One prompt was shown at a time, and each sentence had its own correction button. Write, wait, read, move on — ten times. My writing kept stopping.</dd></div>
+          <div><dt>Direction</dt><dd>List all ten prompts on one screen and send every written sentence in a single correction request. Results move to a separate “Step 02 · Review”.</dd></div>
+          <div><dt>Expected effect</dt><dd>Writing and reviewing become two focused phases instead of ten interruptions.</dd></div>
+        </dl>
+      </div>
+
+      <!-- Case 3 -->
+      <div class="cs-block reveal">
+        <p class="cs-label">6-3. Case 03 · Dec 15, 2026</p>
+        <h3 class="cs-h">From a synthetic voice — to real people saying my sentences.</h3>
+      </div>
+      <div class="ej-case reveal">
+        <div class="ej-case__shot"><span class="tag">BEFORE</span><img src="../assets/img/english-journey/ej-before-tts.png" alt="Earlier version: text-to-speech player with speed and repeat"></div>
+        <div class="ej-case__shot"><span class="tag tag--green">AFTER</span><img src="../assets/img/english-journey/ej-shadow.png" alt="Current version: corrected sentences matched with real speech videos"></div>
+        <dl class="ej-case__notes">
+          <div><dt>Problem found</dt><dd>I had added a text-to-speech player with speed and repeat options. In practice, a synthetic voice didn’t help me sound natural — the goal of shadowing.</dd></div>
+          <div><dt>Direction</dt><dd>Remove text-to-speech and connect each corrected sentence, in order, to real spoken English from YouGlish.</dd></div>
+          <div><dt>Expected effect</dt><dd>Practice that matches the purpose, with one less feature to manage.</dd></div>
+        </dl>
+      </div>
+
+      <div class="cs-block reveal">
+        <p class="cs-label">6-4. Other Changes from Use</p>
+        <ul class="chips">
+          <li>60 Days Challenge moved to the top of home</li>
+          <li>Personal records locked with a local password</li>
+          <li>Scheduled 1·3·7-day review screen removed to keep the flow simple</li>
+          <li>Ten prompts per A day and two per B day</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- 7. LAUNCH -->
+    <div class="cs-bar" id="launch"><h2>7. Launch &amp; Next Steps</h2></div>
+    <div class="cs-body">
+      <div class="cs-block reveal">
+        <p class="cs-label">7-1. Launch</p>
+        <h3 class="cs-h">Live on GitHub Pages, in use every day.</h3>
+        <p class="cs-p">The service is deployed on GitHub Pages as a web app that works offline and installs on a phone’s home screen. I use it for my own English study and ship changes as I find them.</p>
+      </div>
+      <ol class="ej-timeline reveal">
+        <li><time>Nov 26</time><span>First version: H-class grammar notes</span></li>
+        <li><time>Nov 27</time><span>Vocabulary test, study calendar, backup &amp; restore</span></li>
+        <li><time>Dec 1</time><span>Daily Conversation and English Diary</span></li>
+        <li><time>Dec 7</time><span>60 Days Challenge with writing and correction</span></li>
+        <li><time>Dec 9</time><span>Date-based A/B schedule, idiom cards</span></li>
+        <li><time>Dec 15</time><span>Batch correction, real-video shadowing</span></li>
+      </ol>
+      <div class="takeaway reveal">
+        <h3>Takeaways</h3>
+        <p class="cs-p">Building and using the product myself made design decisions concrete: the best changes were often removals — fewer choices, fewer buttons, fewer features. Testing with real use, not assumptions, decided what stayed.</p>
+      </div>
+      <div class="takeaway reveal">
+        <h3>Next Steps</h3>
+        <p class="cs-p">Keep improving from daily use, run usability tests with other learners, and use study records to decide what to improve next. These are plans — no user testing has been done yet.</p>
+      </div>
+    </div>
+
+    <!-- OTHER PROJECTS -->
+    <div class="cs-bar" id="other"><h2>8. Other Project</h2></div>
+    <div class="other">
+      <article class="other-card reveal">
+        <div>
+          <h3>Heart Path</h3>
+          <p>People check their health data often, but don’t always understand what the numbers mean. Heart Path translates heart data into meaning and guides users to clear next steps.</p>
+          <div class="btns"><a class="btn-sm" href="heartpath.html">View Case Study</a></div>
+        </div>
+        <div class="other-card__media"><img src="../assets/img/heartpath/hero.png" alt="Heart Path app screens"></div>
+      </article>
+      <article class="other-card other-card--flip reveal">
+        <div>
+          <h3>Korail Talk</h3>
+          <p>A redesign that helps first-time visitors to Korea book train tickets on their own — search places, not station names.</p>
+          <div class="btns"><a class="btn-sm" href="korailtalk.html">View Case Study</a></div>
+        </div>
+        <div class="other-card__media"><img src="../assets/img/korail/hero.png" alt="Korail Talk redesign on two phones"></div>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__inner">
+      <div class="site-footer__top">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let’s start<br>creating together</h2>
+          <a class="btn-grey" href="../contact.html">Let’s talk <svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z"/></svg></a>
+        </div>
+        <div class="footer-links">
+          <div class="col"><a href="../index.html">Home</a><a href="index.html">Case Studies</a>
+        <a href="../work.html">Work</a><a href="../about.html">About</a><a href="../contact.html">Contact</a></div>
+          <div class="col">
+            <a href="#" data-todo="linkedin">Linkedin <svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z" fill="#fff"/></svg></a>
+            <a href="#" data-todo="dribbble">Dribbble <svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z" fill="#fff"/></svg></a>
+            <a href="mailto:hn35987@gmail.com">Gmail <svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z" fill="#fff"/></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="site-footer__bottom"><span><span data-year>2026</span> Designed by SKY YOO</span></div>
+    </div>
+  </footer>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+  <script src="../assets/js/main.js"></script>
+  <script src="../assets/js/i18n-ko.js"></script>
+  <script src="../assets/js/i18n.js"></script>
+</body>
+</html>

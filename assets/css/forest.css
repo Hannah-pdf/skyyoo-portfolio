@@ -1,0 +1,24 @@
+/* Forest Watershed Map case study only (casestudies/forest-watershed-map.html) */
+
+/* Hero: poster image / autoplay video fills the hero column */
+.cs-hero__top .fw-hero-media { width: 100%; height: auto; border-radius: 12px; display: block; aspect-ratio: 1280 / 660; object-fit: cover; }
+
+/* Source badges: "Built service" vs "My proposal" */
+.fw-badge { display: inline-block; vertical-align: middle; margin-left: 6px; padding: 3px 10px; border-radius: 999px; font-family: var(--f-ui); font-size: 11px; font-weight: 500; letter-spacing: .02em; line-height: 1.4; background: #ececee; color: #555; white-space: nowrap; }
+.fw-badge--built { background: #e3f1e8; color: #1f6b3f; }
+.compare-cards .fw-badge { margin: 0 0 16px 4px; }
+
+/* Screen grids */
+.fw-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; width: 1020px; max-width: 100%; }
+.fw-grid--3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.fw-shot { margin: 0; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.fw-shot img { width: 100%; height: auto; border-radius: 4px; display: block; }
+.fw-shot figcaption { font-family: var(--f-ui); font-size: 12px; color: var(--label); text-align: center; }
+.fw-grid .fw-shot img { aspect-ratio: 1600 / 824; object-fit: cover; object-position: left top; background: #ececec; }
+
+@media (max-width: 900px) {
+  .fw-grid--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 600px) {
+  .fw-grid, .fw-grid--3 { grid-template-columns: 1fr; }
+}

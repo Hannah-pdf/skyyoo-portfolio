@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=Space+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pearl.css">
+  <link rel="stylesheet" href="../assets/css/cesium.css">
   <link rel="icon" href="../assets/img/common/logo.svg" type="image/svg+xml">
 </head>
 <body class="case">
@@ -48,7 +49,7 @@
         </div>
       </div>
       <div class="cs-meta reveal">
-        <div><h4>Deliverables</h4><ul><li>Site Analysis &amp; Strategy</li><li>IA &amp; Wireframes</li><li>Main &amp; Pricing Page UI</li><li>Responsive Web</li></ul></div>
+        <div><h4>Deliverables</h4><ul><li>Site Analysis &amp; Strategy</li><li>IA &amp; Wireframes</li><li>Main &amp; Pricing Page UI</li><li>Responsive Web</li><li>Layout Grid &amp; Components</li></ul></div>
         <div><h4>My Role</h4><ul><li>UX/UI Design (100%)</li><li>Site Analysis · Strategy</li><li>Information Architecture</li><li>Components</li></ul></div>
         <div><h4>Tool</h4><ul><li>Figma</li><li>html.to.design</li><li>AI layout drafts</li></ul></div>
         <div><h4>Project Context</h4><ul><li>Concept redesign<br>(not affiliated with Cesium)</li><li>2026 – ongoing</li><li>Solo project</li></ul></div>
@@ -228,18 +229,115 @@
       </figure>
 
       <div class="cs-block reveal">
-        <p class="cs-label">4-4. Mobile &amp; Components</p>
-        <h3 class="cs-h">The same structure, on a phone.</h3>
-        <p class="cs-p">The main and pricing pages adapt to mobile, built from shared components for navigation, cards, buttons and the FAQ.</p>
+        <p class="cs-label">4-4. Layout Grid</p>
+        <h3 class="cs-h">Five columns for the page, twelve for pricing.</h3>
+        <p class="cs-p">The main page sits on a 1920px frame with a five-column stretch grid. Each section is built with auto layout inside it, so spacing holds when the content changes. The pricing plans use a tighter twelve-column grid, 1240px wide, where every plan card spans three columns.</p>
+      </div>
+      <div class="cards3 reveal">
+        <div class="card"><b>DESKTOP · MAIN PAGE</b><h4>5-column grid</h4>
+          <ul class="cz-dl"><li><span>Frame</span><strong>1920px</strong></li><li><span>Columns</span><strong>5, stretch</strong></li><li><span>Margin</span><strong>48px</strong></li><li><span>Gutter</span><strong>88px</strong></li></ul></div>
+        <div class="card"><b>DESKTOP · PRICING</b><h4>12-column grid</h4>
+          <ul class="cz-dl"><li><span>Content width</span><strong>1240px</strong></li><li><span>Column</span><strong>76px</strong></li><li><span>Gutter</span><strong>30px</strong></li><li><span>Plan card</span><strong>3 columns</strong></li></ul></div>
+        <div class="card"><b>MOBILE</b><h4>Single-column flow</h4>
+          <ul class="cz-dl"><li><span>Frame</span><strong>393px</strong></li><li><span>Side margin</span><strong>16–24px</strong></li><li><span>Card gap</span><strong>16px</strong></li><li><span>Industry cards</span><strong>2 per row</strong></li></ul></div>
+      </div>
+      <figure class="fig reveal">
+        <div class="cz-grid cz-grid--5" data-cz-grid>
+          <img src="../assets/img/cesium/grid-main-hero.jpg" width="1440" height="900" alt="Main page hero with the five-column layout grid shown over it">
+          <div class="cz-grid__cols" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <button class="cz-toggle" type="button" aria-pressed="true" data-cz-toggle><span class="on">Hide grid</span><span class="off">Show grid</span></button>
+        <figcaption>Main page hero on the five-column grid — 48px margins, 88px gutters</figcaption>
+      </figure>
+      <figure class="fig reveal">
+        <div class="cz-grid cz-grid--12" data-cz-grid>
+          <img src="../assets/img/cesium/grid-pricing.jpg" width="1440" height="758" alt="Pricing plans with the twelve-column layout grid shown over them">
+          <div class="cz-grid__cols" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        </div>
+        <button class="cz-toggle" type="button" aria-pressed="true" data-cz-toggle><span class="on">Hide grid</span><span class="off">Show grid</span></button>
+        <figcaption>Pricing plans on the twelve-column grid — each card spans three columns (288px)</figcaption>
+      </figure>
+
+      <div class="cs-block reveal">
+        <p class="cs-label">4-5. Desktop → Mobile</p>
+        <h3 class="cs-h">Same content, re-flowed for a 393px screen.</h3>
+        <p class="cs-p">I designed the mobile main and pricing pages as their own frames, not scaled-down copies of the desktop. Each section keeps its content, but the layout is rebuilt for a narrow screen.</p>
+      </div>
+      <div class="table-wrap reveal">
+        <table class="cs-table">
+          <thead><tr><th>Section</th><th>Desktop · 1920px</th><th>Mobile · 393px</th></tr></thead>
+          <tbody>
+            <tr><td>Header</td><td>Logo and five menu items</td><td>Logo and a menu button</td></tr>
+            <tr><td>Hero</td><td>Headline over a full-bleed globe</td><td>Globe on top, headline and full-width buttons below</td></tr>
+            <tr><td>Industries</td><td>Four cards in a row, text over the image</td><td>2 × 2 grid, text below the image</td></tr>
+            <tr><td>Platform</td><td>Alternating image and text rows</td><td>Compact cards, image left and text right</td></tr>
+            <tr><td>Pricing</td><td>Four plans side by side</td><td>One column, Custom plan first</td></tr>
+            <tr><td>FAQ</td><td>Title on the left, questions on the right</td><td>Title above, questions stacked</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="cz-rwd reveal">
+        <div class="cz-rwd__head"><h4>Hero</h4><p>The globe moves above the headline, and the two actions become full-width buttons.</p></div>
+        <div class="cz-rwd__pair">
+          <figure class="cz-rwd__d"><img src="../assets/img/cesium/grid-main-hero.jpg" width="1440" height="900" alt="Desktop hero"><figcaption>Desktop · 1920px</figcaption></figure>
+          <figure class="cz-rwd__m"><img src="../assets/img/cesium/rwd-hero-mobile.jpg" width="600" height="1427" alt="Mobile hero"><figcaption>Mobile · 393px</figcaption></figure>
+        </div>
+      </div>
+      <div class="cz-rwd reveal">
+        <div class="cz-rwd__head"><h4>Industries</h4><p>Four cards in a row become a 2 × 2 grid, and the text moves below each image.</p></div>
+        <div class="cz-rwd__pair">
+          <figure class="cz-rwd__d"><img src="../assets/img/cesium/rwd-industries-desktop.jpg" width="1440" height="615" alt="Desktop industries section with four cards in a row"><figcaption>Desktop · 1920px</figcaption></figure>
+          <figure class="cz-rwd__m"><img src="../assets/img/cesium/rwd-industries-mobile.jpg" width="600" height="817" alt="Mobile industries section with a two-by-two card grid"><figcaption>Mobile · 393px</figcaption></figure>
+        </div>
+      </div>
+      <div class="cz-rwd reveal">
+        <div class="cz-rwd__head"><h4>Platform</h4><p>Alternating rows become compact cards, with the image on the left and a shorter description on the right.</p></div>
+        <div class="cz-rwd__pair">
+          <figure class="cz-rwd__d"><img src="../assets/img/cesium/rwd-platform-desktop.jpg" width="1440" height="1478" alt="Desktop platform section with alternating image and text rows"><figcaption>Desktop · 1920px</figcaption></figure>
+          <figure class="cz-rwd__m"><img src="../assets/img/cesium/rwd-platform-mobile.jpg" width="600" height="916" alt="Mobile platform section with stacked compact cards"><figcaption>Mobile · 393px</figcaption></figure>
+        </div>
+      </div>
+      <div class="cz-rwd reveal">
+        <div class="cz-rwd__head"><h4>Pricing</h4><p>The four plans stack in one column, and the Custom plan moves to the top.</p></div>
+        <div class="cz-rwd__pair">
+          <figure class="cz-rwd__d"><img src="../assets/img/cesium/grid-pricing.jpg" width="1440" height="758" alt="Desktop pricing plans side by side"><figcaption>Desktop · 1920px</figcaption></figure>
+          <figure class="cz-rwd__m"><img src="../assets/img/cesium/rwd-pricing-mobile.jpg" width="600" height="1542" alt="Mobile pricing with the Custom plan first"><figcaption>Mobile · 393px</figcaption></figure>
+        </div>
       </div>
       <figure class="fig reveal">
         <div class="row">
           <img src="../assets/img/cesium/mobile-main.jpg" width="280" alt="Mobile main page">
           <img src="../assets/img/cesium/mobile-pricing.jpg" width="280" alt="Mobile pricing page">
         </div>
-        <img src="../assets/img/cesium/components.jpg" width="1000" alt="Component set for navigation, cards, buttons and FAQ">
-        <figcaption>Mobile main and pricing pages (top) and the component set (bottom)</figcaption>
+        <figcaption>Full mobile main and pricing pages</figcaption>
       </figure>
+
+      <div class="cs-block reveal">
+        <p class="cs-label">4-6. Components</p>
+        <h3 class="cs-h">Reusable parts, with their states.</h3>
+        <p class="cs-p">Repeated parts of the page are Figma components with variants for each state — industry cards, buttons, header menu items, the FAQ accordion and carousel arrows — so every instance stays consistent across pages.</p>
+      </div>
+      <div class="cz-cmp reveal">
+        <figure class="cz-cmp--wide"><div class="cz-cmp__media"><img src="../assets/img/cesium/cmp-industry-card.jpg" width="901" height="512" alt="Industry card component, default and hover variants"></div><figcaption><strong>Industry card</strong><span>Default and hover</span></figcaption></figure>
+        <figure><div class="cz-cmp__media"><img src="../assets/img/cesium/cmp-buttons.jpg" width="622" height="660" alt="Button component variants"></div><figcaption><strong>Buttons</strong><span>Primary, secondary and arrow buttons</span></figcaption></figure>
+        <figure><div class="cz-cmp__media"><img src="../assets/img/cesium/cmp-faq.jpg" width="730" height="670" alt="FAQ accordion component, open and closed"></div><figcaption><strong>FAQ accordion</strong><span>Open and closed, as used on the main page</span></figcaption></figure>
+        <figure><div class="cz-cmp__media"><img src="../assets/img/cesium/cmp-nav-items.jpg" width="621" height="872" alt="Header menu item component variants"></div><figcaption><strong>Header menu items</strong><span>Five items for the Platform menu</span></figcaption></figure>
+        <figure><div class="cz-cmp__media"><img src="../assets/img/cesium/cmp-arrows.jpg" width="1000" height="171" alt="Carousel arrow component variants"></div><figcaption><strong>Carousel arrows</strong><span>Left and right, active and inactive</span></figcaption></figure>
+      </div>
+      <figure class="fig reveal">
+        <img src="../assets/img/cesium/components.jpg" width="1000" alt="Component page in Figma with the header, mega menu, hero and event carousel">
+        <figcaption>The component page in Figma, with the header mega menu and event carousel</figcaption>
+      </figure>
+      <script>
+        document.querySelectorAll('[data-cz-toggle]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var on = btn.getAttribute('aria-pressed') !== 'true';
+            btn.setAttribute('aria-pressed', on);
+            btn.previousElementSibling.classList.toggle('is-off', !on);
+          });
+        });
+      </script>
     </div>
 
     <!-- 5. TAKEAWAYS -->

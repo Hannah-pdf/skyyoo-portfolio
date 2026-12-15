@@ -1,0 +1,58 @@
+/* Cesium case study only (linked from casestudies/cesium.html).
+   Layout-grid overlays, desktop → mobile pairs and the component sheet.
+   Grid values come from the Figma frames:
+   main page 1920px, 5 columns, stretch, 48px margin, 88px gutter;
+   pricing 1240px content, 12 columns of 76px, 30px gutter. */
+
+/* Spec cards: small label / value list inside .card */
+.cz-dl { list-style: none; margin: 14px 0 0; padding: 0; font-family: var(--f-case); font-size: 15px; }
+.cz-dl li { display: flex; justify-content: space-between; gap: 12px; padding: 9px 0; border-top: 1px solid #ececee; }
+.cz-dl span { color: var(--mute); }
+.cz-dl strong { font-weight: 500; color: var(--ink); text-align: right; }
+
+/* Image with a layout-grid overlay */
+.cz-grid { position: relative; width: 1100px; max-width: 100%; border-radius: 4px; overflow: hidden; }
+.cz-grid img { width: 100%; border-radius: 0; }
+.cz-grid__cols { position: absolute; inset: 0; display: grid; pointer-events: none; transition: opacity .35s var(--ease); }
+.cz-grid__cols i { background: rgba(255, 59, 48, .12); box-shadow: inset 1px 0 0 rgba(255, 59, 48, .45), inset -1px 0 0 rgba(255, 59, 48, .45); }
+/* 5 columns: margin 48/1920, gutter 88 of the 1824px content box */
+.cz-grid--5 .cz-grid__cols { padding: 0 2.5%; grid-template-columns: repeat(5, 1fr); column-gap: 4.8246%; }
+/* 12 columns: 1242px centred in 1920 (339px each side), gutter 30 of 1242 */
+.cz-grid--12 .cz-grid__cols { padding: 0 17.656%; grid-template-columns: repeat(12, 1fr); column-gap: 2.4155%; }
+.cz-grid.is-off .cz-grid__cols { opacity: 0; }
+
+.cz-toggle { font-family: var(--f-case); font-size: 14px; padding: 7px 14px; border: 1px solid #c9cccf; border-radius: 999px; background: #fff; color: var(--ink); cursor: pointer; transition: border-color .2s; }
+.cz-toggle:hover { border-color: var(--ink); }
+.cz-toggle::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 2px; background: rgba(255, 59, 48, .5); vertical-align: 0; }
+.cz-toggle .off, .cz-toggle[aria-pressed="false"] .on { display: none; }
+.cz-toggle[aria-pressed="false"] .off { display: inline; }
+
+/* Desktop → mobile pairs */
+.cz-rwd { width: 1100px; max-width: calc(100% - 48px); display: flex; flex-direction: column; gap: 20px; }
+.cz-rwd__head { display: grid; grid-template-columns: 220px 1fr; gap: 24px; align-items: baseline; }
+.cz-rwd__head h4 { font-family: var(--f-case); font-weight: 500; font-size: 22px; margin: 0; }
+.cz-rwd__head p { font-family: var(--f-case); font-size: 16px; line-height: 1.45; color: var(--body); margin: 0; }
+.cz-rwd__pair { display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 32px; align-items: start; background: #e9ebee; border-radius: 10px; padding: 32px; }
+.cz-rwd__pair figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+.cz-rwd__pair img { width: 100%; border-radius: 6px; box-shadow: 0 6px 20px rgba(0, 0, 0, .12); }
+.cz-rwd__m img { border-radius: 18px; }
+.cz-rwd__pair figcaption { font-family: var(--f-mono); font-size: 12px; color: #7d858b; text-transform: uppercase; }
+
+/* Component sheet */
+.cz-cmp { width: 1100px; max-width: calc(100% - 48px); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.cz-cmp figure { margin: 0; background: #c0c0c0; border-radius: 10px; overflow: hidden; display: flex; flex-direction: column; }
+.cz-cmp__media { flex: 1; display: grid; place-items: center; padding: 20px; }
+.cz-cmp img { width: 100%; border-radius: 0; }
+.cz-cmp--wide { grid-column: span 2; }
+.cz-cmp figcaption { background: #fff; padding: 14px 18px; display: flex; flex-direction: column; gap: 2px; }
+.cz-cmp figcaption strong { font-family: var(--f-case); font-weight: 500; font-size: 16px; color: var(--ink); }
+.cz-cmp figcaption span { font-family: var(--f-case); font-size: 14px; color: var(--body); }
+
+@media (max-width: 900px) {
+  .cz-rwd__head { grid-template-columns: 1fr; gap: 6px; }
+  .cz-rwd__pair { grid-template-columns: 1fr; padding: 20px; gap: 24px; }
+  .cz-rwd__m { width: 220px; max-width: 100%; justify-self: center; }
+  .cz-cmp { grid-template-columns: 1fr; }
+  .cz-cmp--wide { grid-column: auto; }
+  .cz-dl { font-size: 14px; }
+}

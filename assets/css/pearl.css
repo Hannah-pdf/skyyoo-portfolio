@@ -296,3 +296,97 @@ video.cs-video { display: block; max-width: 100%; height: auto; object-fit: cove
 .cs-hero__top .ph-box { width: 100%; max-width: none; }
 .is-pending { opacity: .45; cursor: default; }
 .btn-outline.is-pending:hover { background: none; color: inherit; }
+
+/* ---------- English Journey case study (ej-) ---------- */
+.cs-hero .btns .btn-outline { margin: 0; }
+.ej-stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; width: 1000px; max-width: calc(100% - 48px); }
+.ej-stats div { background: #fff; border: 1px solid #e6e6e8; border-radius: 10px; padding: 26px 24px; }
+.ej-stats strong { display: block; font-family: var(--f-ui); font-weight: 500; font-size: 44px; line-height: 1; color: var(--ink); letter-spacing: -.02em; }
+.ej-stats span { display: block; margin-top: 10px; font-family: var(--f-case); font-size: 14px; color: var(--body); }
+.ej-phones { gap: 8px; }
+.ej-phones img { width: 300px; max-width: 100%; height: auto; border-radius: 0; }
+.ej-scatter { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; width: 1000px; max-width: calc(100% - 8px); }
+.ej-scatter div { background: #fff; border: 1px dashed #c3c7cb; border-radius: 10px; padding: 22px 18px; }
+.ej-scatter div:nth-child(odd) { transform: rotate(-1.5deg); }
+.ej-scatter div:nth-child(even) { transform: rotate(1.5deg) translateY(10px); }
+.ej-scatter b { display: block; font-family: var(--f-mono); font-weight: 400; font-size: 12px; color: var(--mute); text-transform: uppercase; margin-bottom: 8px; }
+.ej-scatter span { font-family: var(--f-case); font-size: 15px; color: var(--ink); line-height: 1.35; }
+.ej-cards { display: grid; grid-template-columns: repeat(6, 1fr); gap: 16px; width: 1000px; max-width: calc(100% - 48px); }
+.ej-cards .card { grid-column: span 2; padding: 26px 24px; }
+.ej-cards .card:nth-child(4) { grid-column: 2 / span 2; }
+.ej-cards .card h4 { font-size: 20px; }
+.ej-goals { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; width: 1000px; max-width: calc(100% - 48px); border-top: 1px solid var(--ink); }
+.ej-goals div { padding: 24px 20px 0 0; }
+.ej-goals div + div { padding-left: 20px; border-left: 1px solid #d6d8da; }
+.ej-goals b { font-family: var(--f-mono); font-weight: 400; font-size: 12px; color: #1b7fe0; text-transform: uppercase; }
+.ej-goals h4 { font-family: var(--f-case); font-weight: 500; font-size: 21px; line-height: 1.25; margin: 10px 0 8px; }
+.ej-goals p { font-family: var(--f-case); font-size: 15px; color: var(--body); margin: 0; line-height: 1.45; }
+.ej-flow { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); gap: 28px; width: 1060px; max-width: calc(100% - 8px); counter-reset: none; }
+.ej-flow li { position: relative; background: #fff; border: 1px solid #e6e6e8; border-radius: 10px; padding: 18px 16px; }
+.ej-flow li:first-child { background: #1b7fe0; border-color: #1b7fe0; }
+.ej-flow li:first-child b, .ej-flow li:first-child strong, .ej-flow li:first-child span { color: #fff; }
+.ej-flow li + li::before { content: "→"; position: absolute; left: -22px; top: 50%; transform: translateY(-50%); color: #a4abb0; font-family: var(--f-ui); font-size: 16px; }
+.ej-flow b { display: block; font-family: var(--f-mono); font-weight: 400; font-size: 11px; color: #1b7fe0; text-transform: uppercase; }
+.ej-flow strong { display: block; font-family: var(--f-case); font-weight: 500; font-size: 18px; margin: 6px 0 4px; }
+.ej-flow span { font-family: var(--f-ui); font-size: 13px; line-height: 1.35; color: var(--body); }
+.ej-case { display: grid; grid-template-columns: 300px 300px 1fr; gap: 24px 32px; align-items: start; width: 1060px; max-width: calc(100% - 48px); margin-top: -64px; }
+.ej-case__shot { text-align: center; }
+.ej-case__shot img { width: 100%; height: auto; display: block; margin-top: 8px; }
+.ej-case .tag { display: inline-block; padding: 6px 14px; border-radius: 999px; background: #e6e6e8; font-family: var(--f-case); font-weight: 500; font-size: 14px; }
+.ej-case .tag--green { background: var(--green); color: #fff; }
+.ej-case__notes { margin: 44px 0 0; display: flex; flex-direction: column; gap: 22px; }
+.ej-case__notes div { border-top: 1px solid #d6d8da; padding-top: 14px; }
+.ej-case__notes dt { font-family: var(--f-mono); font-size: 12px; color: var(--mute); text-transform: uppercase; margin-bottom: 6px; }
+.ej-case__notes div:last-child dt { color: var(--green); }
+.ej-case__notes dd { margin: 0; font-family: var(--f-case); font-size: 16px; line-height: 1.45; color: var(--body); }
+.ej-timeline { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(6, 1fr); width: 1000px; max-width: calc(100% - 48px); border-top: 2px solid var(--ink); }
+.ej-timeline li { position: relative; padding: 22px 14px 0 0; }
+.ej-timeline li::before { content: ""; position: absolute; top: -7px; left: 0; width: 12px; height: 12px; border-radius: 50%; background: var(--ink); }
+.ej-timeline li:last-child::before { background: #1b7fe0; box-shadow: 0 0 0 5px rgba(27,127,224,.18); }
+.ej-timeline time { display: block; font-family: var(--f-mono); font-size: 13px; color: var(--mute); margin-bottom: 6px; }
+.ej-timeline span { font-family: var(--f-case); font-size: 15px; line-height: 1.4; color: var(--ink); }
+@media (max-width: 1100px) {
+  .ej-case { grid-template-columns: 1fr 1fr; }
+  .ej-case__notes { grid-column: 1 / -1; margin-top: 8px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+  .ej-flow { grid-template-columns: repeat(3, 1fr); row-gap: 16px; }
+  .ej-flow li:nth-child(4)::before { display: none; }
+}
+@media (max-width: 760px) {
+  .ej-stats { grid-template-columns: 1fr 1fr; }
+  .ej-stats strong { font-size: 36px; }
+  .ej-phones img { width: calc(33.3% - 6px); }
+  .ej-scatter { grid-template-columns: 1fr 1fr; max-width: calc(100% - 48px); }
+  .ej-scatter div:last-child { grid-column: 1 / -1; }
+  .ej-cards { grid-template-columns: 1fr; }
+  .ej-cards .card, .ej-cards .card:nth-child(4) { grid-column: auto; }
+  .ej-goals { grid-template-columns: 1fr 1fr; row-gap: 24px; }
+  .ej-goals div:nth-child(3) { padding-left: 0; border-left: 0; }
+  .ej-flow { grid-template-columns: 1fr; gap: 10px; max-width: calc(100% - 48px); }
+  .ej-flow li + li::before { content: "↓"; left: 50%; top: -12px; transform: translate(-50%, -50%); }
+  .ej-flow li:nth-child(4)::before { display: block; }
+  .ej-flow li { padding-left: 16px; }
+  .ej-case { gap: 16px; margin-top: -40px; }
+  .ej-case__notes { grid-template-columns: 1fr; gap: 14px; }
+  .ej-timeline { grid-template-columns: 1fr; border-top: 0; border-left: 2px solid var(--ink); padding-left: 20px; gap: 18px; }
+  .ej-timeline li { padding: 0; }
+  .ej-timeline li::before { top: 4px; left: -27px; }
+}
+
+/* ---------- Password-locked case studies ---------- */
+.lock-gate { min-height: calc(100vh - 84px); display: grid; place-items: center; padding: 120px var(--gutter, 24px) 80px; }
+.lock-gate__box { width: 440px; max-width: 100%; text-align: center; }
+.lock-gate__icon { display: inline-grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--ink); }
+.lock-gate__icon svg { width: 24px; height: 24px; fill: #fff; }
+.lock-gate__label { font-family: var(--f-mono); font-size: 13px; color: var(--red); text-transform: uppercase; margin: 22px 0 8px; }
+.lock-gate h1 { font-family: var(--f-ui); font-weight: 500; font-size: clamp(30px, 4vw, 42px); line-height: 1.15; letter-spacing: -.02em; margin: 0 0 14px; }
+.lock-gate__text { font-family: var(--f-case); font-size: 16px; line-height: 1.5; color: var(--body); margin: 0 0 28px; }
+.lock-gate__form { display: flex; gap: 8px; }
+.lock-gate__form input { flex: 1; min-width: 0; font: 16px var(--f-ui); padding: 12px 16px; border: 1px solid #c9cccf; border-radius: 999px; background: #fff; }
+.lock-gate__form input:focus { outline: 2px solid var(--ink); outline-offset: 1px; }
+.lock-gate__form button { font: 500 15px var(--f-ui); padding: 12px 22px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; cursor: pointer; }
+.lock-gate__form button:disabled { opacity: .5; cursor: default; }
+.lock-gate__msg { min-height: 22px; margin: 12px 0 0; font-family: var(--f-ui); font-size: 14px; color: var(--red); }
+.lock-gate__help { font-family: var(--f-ui); font-size: 14px; color: var(--mute); margin: 18px 0 0; }
+.lock-gate__help a { text-decoration: underline; }
+.lock-badge { display: inline-flex; align-items: center; gap: 6px; }
+.lock-badge svg { width: 12px; height: 12px; fill: currentColor; }

@@ -10,6 +10,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;800&family=Space+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/css/style.css">
   <link rel="stylesheet" href="../assets/css/pearl.css">
+  <link rel="stylesheet" href="../assets/css/forest.css">
   <link rel="icon" href="../assets/img/common/logo.svg" type="image/svg+xml">
 </head>
 <body class="case">
@@ -35,19 +36,19 @@
   <main class="cs">
     <section class="cs-hero">
       <div class="cs-hero__top">
-        <img class="reveal" src="../assets/img/forest/hero.png" alt="Spatial analysis panel on a laptop over a 3D forest terrain map">
+        <img class="reveal fw-hero-media" src="../assets/img/forest/forest-thumb-poster.jpg" data-video="../assets/video/forest/forest-thumb.mp4" alt="The built Forest Watershed Map service: running a spatial analysis, viewing results, and a debris-flow simulation">
         <div class="reveal">
           <h1 class="cs-title">Forest Watershed Map</h1>
           <p class="cs-tagline">Complex spatial data, clearly</p>
-          <p class="cs-summary">An upgrade of a forest watershed digital-map platform for the Korea Forest Conservation Association. I managed the project and its requirements, and — as my own design proposal — redesigned the forest-disaster spatial analysis so that non-experts can reach results just by choosing conditions.</p>
+          <p class="cs-summary">An upgrade of a forest watershed digital-map platform for the Korea Forest Conservation Association. I managed the project, its requirements and specs, working with a team designer and three developers through delivery. Separately, I made my own design proposal for the forest-disaster spatial analysis, so that non-experts can reach results just by choosing conditions.</p>
           <a class="btn-outline" href="#deliver">View Screens</a>
         </div>
       </div>
       <div class="cs-meta reveal">
-        <div><h4>Deliverables</h4><ul><li>Requirements Analysis</li><li>Screen Design &amp; Functional Spec</li><li>GIS Spatial Analysis UI</li><li>Attribute Table (ag-Grid) Design</li></ul></div>
+        <div><h4>Deliverables</h4><ul><li>Requirements Analysis</li><li>Screen Design &amp; Functional Spec</li><li>GIS Spatial Analysis UI</li><li>Attribute Table (ag-Grid) Design</li><li>Completion Report</li></ul></div>
         <div><h4>My Role</h4><ul><li>Project Management (80%)</li><li>Requirements Analysis (50%)</li><li>API &amp; Data Structure Review</li><li>UX/UI Design Proposal</li></ul></div>
         <div><h4>Tool</h4><ul><li>Figma</li><li>QGIS · PostgreSQL</li><li>Microsoft Teams</li><li>Word · Excel · PowerPoint</li></ul></div>
-        <div><h4>Project Context</h4><ul><li>Client: Korea Forest<br>Conservation Association</li><li>2026.08 – ongoing (year 3)</li><li>6-person team · 3 developers</li></ul></div>
+        <div><h4>Project Context</h4><ul><li>Client: Korea Forest<br>Conservation Association</li><li>2026.08 – 2026.12 (year 3)</li><li>6-person team · 3 developers</li></ul></div>
       </div>
     </section>
 
@@ -66,15 +67,15 @@
           <ul class="chips"><li>Formulas typed by hand</li><li>Users must bring their own data</li><li>Built for expert analysis</li></ul>
         </div>
         <div>
-          <span class="tag tag--green">TO-BE</span>
-          <img src="../assets/img/forest/tobe.png" width="500" alt="New guided analysis panel">
-          <ul class="chips chips--green"><li>Analysis scope at a glance</li><li>Step-by-step conditions</li><li>Analyze with chips — no attribute knowledge</li><li>One panel, no scrolling</li><li>Panel never hides the results</li></ul>
+          <span class="tag tag--green">TO-BE</span> <span class="fw-badge fw-badge--built">Built service</span>
+          <img src="../assets/img/forest/live-conditions.jpg" width="500" alt="Guided analysis panel in the built service">
+          <ul class="chips chips--green"><li>Analysis scope at a glance</li><li>Step-by-step conditions</li><li>Analyze with chips — no attribute knowledge</li><li>Results as tables, ready to download</li></ul>
         </div>
       </div>
       <div class="note reveal">
         <p class="tag">DESIGNER’S NOTE</p>
-        <h4>My part, and my proposal</h4>
-        <p>In the project with three developers, my part was project management, requirements and specs. The screens in this case study are my own design proposal, made separately from the design that was built with the developers.</p>
+        <h4>Who made what</h4>
+        <p>In this project, my part was project management, requirements and specs. Screens marked “Built service” are the team’s final design as delivered: the UI by our team designer, built by three developers, captured for the completion report. Screens marked “My proposal” are my own design proposal, made separately from the built design.</p>
       </div>
       <figure class="fig reveal">
         <div class="steps">
@@ -153,7 +154,7 @@
       </figure>
 
       <div class="cs-block reveal">
-        <p class="cs-label">3-3. Design System &amp; Prototype</p>
+        <p class="cs-label">3-3. Design System &amp; Prototype <span class="fw-badge">My proposal</span></p>
         <h3 class="cs-h">Shared rules for screens that keep changing.</h3>
         <p class="cs-p">For my design proposal, I organized colors, typography and components with Figma Variables, and connected the main analysis flows into a prototype.</p>
       </div>
@@ -168,29 +169,52 @@
     <div class="cs-bar" id="deliver"><h2>4. Refine · Deliver</h2></div>
     <div class="cs-body">
       <div class="cs-block reveal">
-        <p class="cs-label">4-1. AS-IS → TO-BE</p>
+        <p class="cs-label">4-1. Final Design <span class="fw-badge fw-badge--built">Built service</span></p>
         <h3 class="cs-h">From an expert tool to a guided panel.</h3>
-        <p class="cs-p">The previous tool required typing formulas and bringing your own data. The new panel fixes the analysis scope and breaks conditions into steps, so users pick chips instead of attribute names.</p>
+        <p class="cs-p">The previous tool required typing formulas and bringing your own data. In the delivered service, the analysis runs in steps — area, conditions, management targets — and users pick chips instead of attribute names. These are the team’s final screens, built by the developers on our team designer’s UI.</p>
       </div>
       <figure class="fig reveal">
-        <div class="row" style="align-items:center">
-          <img src="../assets/img/forest/before.png" width="460" alt="Previous GIS tool">
-          <img src="../assets/img/forest/after.png" width="600" alt="New spatial analysis panel on a laptop">
+        <img src="../assets/img/forest/report-panel-steps.jpg" width="1020" alt="Spatial analysis panel in five steps: area, disaster conditions, terrain, management targets and buffer, results">
+        <figcaption>The analysis panel, step by step — from the project completion report</figcaption>
+      </figure>
+      <figure class="fig reveal">
+        <div class="fw-grid">
+          <figure class="fw-shot"><img src="../assets/img/forest/before.png" alt="Previous GIS tool"><figcaption>Before: the previous GIS tool</figcaption></figure>
+          <figure class="fw-shot"><img src="../assets/img/forest/live-conditions.jpg" alt="Choosing disaster conditions with chips in the built service"><figcaption>After: choosing conditions with chips</figcaption></figure>
         </div>
-        <figcaption>Previous GIS tool (left) and the new spatial analysis panel (right)</figcaption>
       </figure>
 
       <div class="cs-block reveal">
-        <p class="cs-label">4-2. Result Screen</p>
-        <h3 class="cs-h">Lighter results for everyday PCs.</h3>
-        <p class="cs-p">Spatial data is huge and heavy. Considering the PC specs of non-expert users, I proposed keeping up to five analysis results at a time.</p>
+        <p class="cs-label">4-2. Result Screen <span class="fw-badge fw-badge--built">Built service</span></p>
+        <h3 class="cs-h">From matching watersheds to management targets.</h3>
+        <p class="cs-p">Results open as an attribute table under the map, split into tabs for streams, buildings, roads and forest infrastructure, and can be downloaded as xlsx or shp. Spatial data is heavy, so considering everyday PCs, I proposed keeping up to five results at a time — the service keeps the latest five.</p>
       </div>
-      <figure class="fig reveal"><img src="../assets/img/forest/result.png" width="900" alt="Analysis result screen with attribute table"></figure>
+      <figure class="fig reveal">
+        <img src="../assets/img/forest/live-result.jpg" width="1020" alt="Analysis result with matching watersheds highlighted and an attribute table">
+        <div class="fw-grid">
+          <figure class="fw-shot"><img src="../assets/img/forest/report-buildings-result.jpg" alt="Buildings found within the buffer around a selected watershed"><figcaption>Buildings found within the buffer</figcaption></figure>
+          <figure class="fw-shot"><img src="../assets/img/forest/live-targets.jpg" alt="Management targets near a watershed shown on the map"><figcaption>Management targets on the map</figcaption></figure>
+        </div>
+        <figcaption>Screens of the built service, captured for the completion report</figcaption>
+      </figure>
 
       <div class="cs-block reveal">
-        <p class="cs-label">4-3. High-fidelity Design (My Proposal)</p>
+        <p class="cs-label">4-3. Across the Platform <span class="fw-badge fw-badge--built">Built service</span></p>
+        <h3 class="cs-h">One map for layers, buildings and simulations.</h3>
+        <p class="cs-p">Beyond the analysis panel, the delivered platform covers layer lookup with attribute tables, nationwide 3D buildings, and debris-flow simulation playback. I tracked these requirements from spec to test and wrote them up in the completion report.</p>
+      </div>
+      <figure class="fig reveal">
+        <div class="fw-grid fw-grid--3">
+          <figure class="fw-shot"><img src="../assets/img/forest/live-layers.jpg" alt="Layer panel with an attribute table of forest watersheds"><figcaption>Layers and attribute table</figcaption></figure>
+          <figure class="fw-shot"><img src="../assets/img/forest/report-3d-buildings.jpg" alt="Nationwide 3D buildings layer"><figcaption>3D buildings</figcaption></figure>
+          <figure class="fw-shot"><img src="../assets/img/forest/live-ramms.jpg" alt="Debris-flow simulation playing over 3D terrain"><figcaption>Debris-flow simulation</figcaption></figure>
+        </div>
+      </figure>
+
+      <div class="cs-block reveal">
+        <p class="cs-label">4-4. High-fidelity Design <span class="fw-badge">My proposal</span></p>
         <h3 class="cs-h">Simple analysis, all in one panel.</h3>
-        <p class="cs-p">Choose conditions → find management targets → view the attribute table, all within one panel. The analysis scope stays fixed and the conditions are split into four steps, so users reach results without scrolling.</p>
+        <p class="cs-p">Separately from the built design, I proposed my own version: choose conditions → find management targets → view the attribute table, all within one panel. The analysis scope stays fixed and the conditions are split into four steps, so users reach results without scrolling.</p>
       </div>
       <figure class="fig reveal">
         <div class="row">
@@ -205,15 +229,15 @@
     <div class="cs-body">
       <div class="takeaway reveal">
         <h3>What went well</h3>
-        <p class="cs-p">By defining the end user first, I could propose a service that fits them and set the main design flow and direction.</p>
+        <p class="cs-p">By defining the end user first, the team shared one standard for the screens, and the project was delivered with the completion report in December 2026.</p>
       </div>
       <div class="takeaway reveal">
         <h3>Limitations</h3>
-        <p class="cs-p">I haven’t been able to run user testing yet. This is my own proposal, separate from the design being built, so it hasn’t been validated in real use.</p>
+        <p class="cs-p">We didn’t run formal user testing with forest-agency staff. My own proposal is separate from the built design, so it hasn’t been validated in real use.</p>
       </div>
       <div class="takeaway reveal">
         <h3>Next Steps</h3>
-        <p class="cs-p">Development is in progress. I’ll keep managing requirements and specs with the team, and keep refining my proposal as the product takes shape.</p>
+        <p class="cs-p">I’d test the delivered analysis flow with real users, and compare it with my proposal to see which choices actually make results easier to reach.</p>
       </div>
     </div>
 

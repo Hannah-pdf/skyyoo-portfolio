@@ -146,15 +146,7 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
 .story-cta .label { font-size: 16px; margin: 0 0 18px; }
 .story-cta p:not(.label) { font-size: 32px; line-height: 1.4; max-width: 720px; margin: 0 auto 32px; }
 
-/* ---------- Hover wobble (like the live site's springy cards) ---------- */
-@keyframes squish {
-  0%   { transform: scale(1) translateY(0); }
-  22%  { transform: scale(.94) translateY(-3px); }
-  48%  { transform: scale(1.012) translateY(0); }
-  68%  { transform: scale(.996); }
-  84%  { transform: scale(1.002); }
-  100% { transform: scale(1); }
-}
+/* ---------- Card hover: calm image, arrow keeps its wobble ---------- */
 @keyframes go-wobble {
   0%   { transform: rotate(0) skew(0, 0); }
   25%  { transform: rotate(52deg) skew(-14deg, 6deg); }
@@ -162,14 +154,16 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
   72%  { transform: rotate(47deg) skew(-3deg, 2deg); }
   100% { transform: rotate(45deg) skew(0, 0); }
 }
-.project-card__media { transform-origin: 50% 60%; }
-.project-card:hover .project-card__media { animation: squish .7s cubic-bezier(.3,.7,.3,1) both; }
-.project-card:hover .project-card__media img { transform: scale(1.03); }
+.project-card__media img { transition: transform .8s cubic-bezier(.2,.7,.2,1); }
+.project-card__go { transition: background .3s ease; }
+.project-card:hover .project-card__media img { transform: scale(1.02); }
 .project-card:hover .project-card__go { animation: go-wobble .7s cubic-bezier(.3,.7,.3,1) forwards; background: rgba(0,0,0,.75); transform: rotate(45deg); }
 .btn-grey:hover, .work-row:hover .work-row__go { animation: go-wobble-small .5s ease-out; }
 @keyframes go-wobble-small { 0%{ transform: translateY(0) rotate(0); } 30%{ transform: translateY(-2px) rotate(-2deg); } 60%{ transform: translateY(-2px) rotate(1.5deg); } 100%{ transform: translateY(-2px) rotate(0); } }
 @media (prefers-reduced-motion: reduce) {
-  .project-card:hover .project-card__media, .project-card:hover .project-card__go, .btn-grey:hover { animation: none; }
+  .project-card__media img { transition: none; }
+  .project-card:hover .project-card__media img { transform: none; }
+  .project-card:hover .project-card__go, .btn-grey:hover { animation: none; }
 }
 
 .projects--square .project-card__media { aspect-ratio: 1 / 1; }
@@ -387,11 +381,9 @@ video.cs-video { display: block; max-width: 100%; height: auto; object-fit: cove
 .lock-gate__form input { flex: 1 1 auto; min-width: 0; box-sizing: border-box; font: 16px var(--f-ui); padding: 14px 20px; border: 1px solid #d6d8da; border-radius: 999px; background: #fff; color: var(--ink); }
 .lock-gate__form input:focus { outline: none; border-color: var(--ink); box-shadow: 0 0 0 3px rgba(0,0,0,.06); }
 .lock-gate__form button { flex: 0 0 auto; font: 500 15px var(--f-ui); padding: 14px 26px; border: 0; border-radius: 999px; background: var(--ink); color: #fff; cursor: pointer; transition: opacity .2s; }
-.lock-gate__form button:hover { opacity: .85; }
+@media (hover: hover) { .lock-gate__form button:hover { opacity: .9; } }
 .lock-gate__form button:disabled { opacity: .5; cursor: default; }
-.lock-gate__form.is-wrong { animation: lock-shake .4s; }
 .lock-gate__form.is-wrong input { border-color: var(--red); }
-@keyframes lock-shake { 20%, 60% { transform: translateX(-6px); } 40%, 80% { transform: translateX(6px); } }
 .lock-gate__msg { min-height: 20px; margin: 12px 0 0; font-family: var(--f-ui); font-size: 14px; color: var(--red); }
 .lock-gate__help { font-family: var(--f-ui); font-size: 14px; color: var(--mute); margin: 14px 0 0; }
 .lock-gate__help a { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
@@ -403,4 +395,3 @@ video.cs-video { display: block; max-width: 100%; height: auto; object-fit: cove
   .lock-gate__form { flex-direction: column; }
   .lock-gate__form button { width: 100%; }
 }
-@media (prefers-reduced-motion: reduce) { .lock-gate__form.is-wrong { animation: none; } }

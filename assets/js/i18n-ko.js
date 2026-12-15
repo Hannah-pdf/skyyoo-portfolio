@@ -577,6 +577,7 @@ window.I18N_KO = {
   "Batch correction, real-video shadowing": "일괄 첨삭, 실제 영상 쉐도잉",
   "Building and using the product myself made design decisions concrete: the best changes were often removals — fewer choices, fewer buttons, fewer features. Testing with real use, not assumptions, decided what stayed.": "직접 만들고 쓰면서 디자인 결정이 구체적이 되었습니다. 좋은 개선은 대개 덜어내는 것이었습니다 — 더 적은 선택, 더 적은 버튼, 더 적은 기능. 무엇을 남길지는 가정이 아니라 실제 사용으로 정했습니다.",
   "Keep improving from daily use, run usability tests with other learners, and use study records to decide what to improve next. These are plans — no user testing has been done yet.": "매일의 사용을 바탕으로 계속 개선하고, 다른 학습자와 사용성 테스트를 진행하며, 학습 기록을 바탕으로 다음 개선을 정할 계획입니다. 아직 사용자 테스트는 진행하지 않았습니다.",
+  "The core loop is still too complex: writing a sentence, getting it corrected and hearing a native speaker happen in separate steps, so practicing one sentence takes too many moves. Next, I want to connect them into one flow per sentence, then run usability tests with other learners. These are plans — no user testing has been done yet.": "핵심 흐름이 아직 복잡해요. 문장을 쓰고, 첨삭을 받고, 원어민 음성을 듣는 과정이 단계별로 나뉘어 있어 한 문장을 연습하는 데 이동이 너무 많아요. 다음에는 이 과정을 문장 하나 단위의 한 흐름으로 잇고, 다른 학습자와 사용성 테스트를 진행하려고 해요. 아직 계획 단계이며 사용자 테스트는 하지 않았어요.",
   "8. Other Project": "8. 다른 프로젝트",
 
   // ---------- Cesium ----------

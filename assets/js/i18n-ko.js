@@ -692,7 +692,14 @@ window.I18N_KO = {
   "3-3. Design System &amp; Prototype": "3-3. 디자인 시스템 &amp; 프로토타입",
   "By defining the end user first, the team shared one standard for the screens, and the project was delivered with the completion report in December 2026.": "최종 사용자를 먼저 정의하자 팀이 화면에 대한 하나의 기준을 공유할 수 있었고, 프로젝트는 2026년 12월 완료보고서와 함께 납품되었습니다.",
   "We didn’t run formal user testing with forest-agency staff. My own proposal is separate from the built design, so it hasn’t been validated in real use.": "산림 기관 실무자와 정식 사용성 테스트는 하지 못했습니다. 개인 제안은 구축된 디자인과 별개라 실제 사용에서 검증되지 않았습니다.",
-  "I’d test the delivered analysis flow with real users, and compare it with my proposal to see which choices actually make results easier to reach.": "납품된 분석 흐름을 실제 사용자와 테스트하고, 제 제안과 비교해 어떤 선택이 결과에 더 쉽게 닿게 하는지 확인하고 싶습니다."
+  "I’d test the delivered analysis flow with real users, and compare it with my proposal to see which choices actually make results easier to reach.": "납품된 분석 흐름을 실제 사용자와 테스트하고, 제 제안과 비교해 어떤 선택이 결과에 더 쉽게 닿게 하는지 확인하고 싶습니다.",
+  "6-4. Case 04 · Dec 16, 2026": "6-4. 사례 04 · 2026.12.16",
+  "From four step indicators — to one clear next step.": "단계 표시 네 개에서 — 분명한 다음 단계 하나로.",
+  "One screen showed the current step four times: tabs, a “STEP 1 / 5” counter, a “STEP 01” label and the bottom buttons. Two kinds of previous/next buttons — for sentences and for steps — looked alike.": "한 화면에서 지금 단계를 네 번 보여줬습니다. 탭, “STEP 1 / 5”, “STEP 01” 라벨, 하단 버튼입니다. 문장을 넘기는 버튼과 단계를 넘기는 이전/다음 버튼도 서로 비슷해 보였습니다.",
+  "Keep only the tabs, restyled as a segmented control. Make “Next: Writing” the single primary button with the step name on it, and label sentence buttons “Previous / Next sentence”.": "단계 표시는 탭 하나만 남기고 세그먼트 컨트롤로 바꿨습니다. 하단에는 단계 이름이 적힌 “다음: 영작” 버튼 하나만 주요 버튼으로 두고, 문장 버튼은 “이전 문장 / 다음 문장”으로 이름을 붙였습니다.",
+  "Less to read before starting, and no guessing what a button moves. Not yet tested with other learners.": "시작 전에 읽을 것이 줄고, 버튼이 무엇을 넘기는지 추측하지 않아도 됩니다. 다른 학습자와의 테스트는 아직 하지 않았습니다.",
+  "6-5. Other Changes from Use": "6-5. 사용하며 바꾼 그 밖의 것들",
+  "One step indicator, clearer next step": "단계 표시 하나로, 다음 단계는 더 분명하게",
 };
 
 /* Page titles */
@@ -705,5 +712,5 @@ window.I18N_KO_TITLES = {
   "Case Studies — SKY YOO": "케이스 스터디 — SKY YOO",
   "Korail Talk — SKY YOO": "코레일톡 — SKY YOO",
   "Heart Path — SKY YOO": "Heart Path — SKY YOO",
-  "Forest Watershed Map — SKY YOO": "산림수계수치지도 — SKY YOO"
+  "Forest Watershed Map — SKY YOO": "산림수계수치지도 — SKY YOO",
 };

@@ -18,9 +18,9 @@ body { font-family: var(--f-ui); font-weight: 500; }
 .site-header.is-scrolled { background: rgba(255,255,255,.88); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px); }
 body.case .site-header.is-scrolled { background: rgba(245,245,245,.9); }
 .site-header__inner { max-width: var(--wrap); height: 84px; padding: 0 var(--side); }
-.logo { gap: 10px; font-size: 19px; font-weight: 800; letter-spacing: .06em; line-height: 1; }
-.logo img { width: auto; height: 34px; display: block; }
-@media (max-width: 760px) { .logo { font-size: 17px; gap: 9px; } .logo img { width: auto; height: 30px; } }
+.logo { gap: 0; font-size: 22px; font-weight: 700; letter-spacing: -.04em; line-height: 1; color: var(--ink); }
+.logo__dot { color: var(--red); }
+@media (max-width: 760px) { .logo { font-size: 19px; } }
 .nav { gap: 26px; font-size: 16px; font-weight: 500; }
 .nav a::after { display: none; }
 /* Text roll: the label slides up and a copy springs in from below */

@@ -204,6 +204,8 @@
     const ratio = () => { if (img.naturalWidth) v.style.aspectRatio = `${img.naturalWidth} / ${img.naturalHeight}`; };
     if (img.complete) ratio(); else img.addEventListener('load', ratio, { once: true });
     img.replaceWith(v);
+    // The reveal observer was watching the <img>; watch the video instead so it fades in.
+    if (v.classList.contains('reveal') && !v.classList.contains('is-in')) { if (io) io.observe(v); else v.classList.add('is-in'); }
     vids.push(v);
   });
   if (vids.length) {

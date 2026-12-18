@@ -115,6 +115,8 @@ html[lang="ko"] body { word-break: keep-all; overflow-wrap: break-word; }
 .about-mission .label { font-size: 16px; margin: 0 0 24px; }
 .about-mission p:not(.label) { font-size: 40px; line-height: 1.4; margin: 0 auto; max-width: 980px; }
 .about-wide img { aspect-ratio: 1082 / 600; object-position: center 60%; }
+.about-wide { margin: 96px 0; }
+.about-mission + .about-row { margin: 0; }
 .services { padding: 120px 0 0; display: grid; grid-template-columns: 1fr 1.6fr; gap: 48px; }
 .services .label { font-size: 16px; margin: 0 0 18px; }
 .services .intro { font-size: 24px; line-height: 1.4; margin: 0; }

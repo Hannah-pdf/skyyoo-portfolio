@@ -399,3 +399,6 @@ video.cs-video { display: block; max-width: 100%; height: auto; object-fit: cove
   .lock-gate__form { flex-direction: column; }
   .lock-gate__form button { width: 100%; }
 }
+.lock-gate__actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 12px 24px; }
+.lock-gate__back { font-family: var(--f-ui); font-size: 15px; color: var(--mute); text-decoration: underline; text-underline-offset: 3px; }
+@media (hover: hover) { .lock-gate__back:hover { color: var(--ink); } }

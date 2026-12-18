@@ -10,7 +10,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Mono&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/css/style.css">
-  <link rel="stylesheet" href="assets/css/pearl.css?v=2">
+  <link rel="stylesheet" href="assets/css/pearl.css?v=3">
 </head>
 <body>
   <header class="site-header">
@@ -27,7 +27,72 @@
     </div>
   </header>
 
-  <main class="page" style="min-height:55vh;padding-top:100px"><p class="eyebrow">🔒 Confidential</p><h1>Work in the Field</h1><p>This content is temporarily unavailable for public viewing.</p><p><a href="contact.html">Contact me</a></p></main>
+  <main class="page">
+    <div class="list-head reveal">
+      <h1>Work in the Field</h1>
+      <p>Client and company projects where I turned scattered requirements<br>into specs, screens and products — together with developers.</p>
+    </div>
+
+    <!-- Featured work with a full case study -->
+    <section class="projects work-feature" aria-label="Featured work">
+      <a class="project-card project-card--wide reveal" href="casestudies/forest-watershed-map.html">
+        <div class="project-card__media">
+          <img src="assets/img/forest/forest-thumb-poster.jpg" data-video="assets/video/forest/forest-thumb.mp4" alt="Forest Watershed Map service: spatial analysis results over a 3D forest map" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover">
+          <span class="project-card__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z" fill="#fff"/></svg></span>
+        </div>
+        <div class="project-card__meta"><p class="project-card__cat"><span class="lock-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1.5A1.5 1.5 0 0 1 20 11.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5v-9A1.5 1.5 0 0 1 5.5 10H7zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>Confidential</span> · Web GIS · Korea Forest Conservation Association · 2026–</p><p class="project-card__title">Forest Watershed Map</p></div>
+      </a>
+      <a class="project-card reveal" href="casestudies/hd-samho-safety-map.html">
+        <div class="project-card__media">
+          <img src="assets/img/work/hd-samho-thumb.jpg" alt="Safety Map screen design with a heatmap of safety inspections" style="object-position:left top">
+          <span class="project-card__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z" fill="#fff"/></svg></span>
+        </div>
+        <div class="project-card__meta"><p class="project-card__cat"><span class="lock-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1.5A1.5 1.5 0 0 1 20 11.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5v-9A1.5 1.5 0 0 1 5.5 10H7zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>Confidential</span> · Service Planning · HD Hyundai Samho · 2025</p><p class="project-card__title">GIS Safety Map</p></div>
+      </a>
+      <a class="project-card reveal" href="casestudies/kier-solar-radiation.html">
+        <div class="project-card__media">
+          <img src="assets/img/kier/app-25cm.jpg" alt="Buildings colored by solar radiation analysis on a 3D map">
+          <span class="project-card__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z" fill="#fff"/></svg></span>
+        </div>
+        <div class="project-card__meta"><p class="project-card__cat"><span class="lock-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1.5A1.5 1.5 0 0 1 20 11.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5v-9A1.5 1.5 0 0 1 5.5 10H7zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>Confidential</span> · PM · Korea Institute of Energy Research · 2025</p><p class="project-card__title">3D Solar Radiation Analysis</p></div>
+      </a>
+    </section>
+
+    <!-- More work (text rows). Add a link in href when a page exists. -->
+    <section class="work-list" aria-label="More work">
+      <article class="work-row reveal">
+        <div><p class="work-row__meta">2024 · PM · 4-person team</p><h3>Urban Digital Twin Pilot (OGC)</h3></div>
+        <div>
+          <p>An international interoperability pilot for standard noise data and 3D city visualization. I managed meetings, schedules and deliverables with overseas partners; the team presented at the OGC Member Meeting and FOSS4G 2024 (Bangkok).</p>
+          <div class="work-row__media">
+            <img src="assets/img/common/about-presentation.png" alt="Presenting the noise simulation visualization">
+            <img src="assets/img/work/ogc-meeting.png" alt="OGC member meeting session">
+          </div>
+        </div>
+        <span class="work-row__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z"/></svg></span>
+      </article>
+      <article class="work-row reveal">
+        <div><p class="work-row__meta">2023–2024 · PM · 3-person team</p><h3>Company Website Renewal</h3></div>
+        <div>
+          <p>Rebuilt the menus, key UI and project showcase after reading customer inquiries as signals. Solution inquiries grew about 50% in the three months after launch.</p>
+          <div class="work-row__media work-row__media--one">
+            <img src="assets/img/work/website-after.png" alt="Renewed company website with a project showcase page">
+          </div>
+        </div>
+        <span class="work-row__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z"/></svg></span>
+      </article>
+      <a class="work-row reveal" href="casestudies/sims.html">
+        <div><p class="work-row__meta"><span class="lock-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1.5A1.5 1.5 0 0 1 20 11.5v9a1.5 1.5 0 0 1-1.5 1.5h-13A1.5 1.5 0 0 1 4 20.5v-9A1.5 1.5 0 0 1 5.5 10H7zm2 0h6V7a3 3 0 0 0-6 0v3z"/></svg>Confidential</span> · Korea Aerospace Research Institute · Planning &amp; UI design</p><h3>Satellite Image Integrated Monitoring System (SIMS)</h3></div>
+        <p>Management system for micro-satellite imagery. I owned the whole system — requirements, functional spec and screen design, including fault monitoring.</p>
+        <span class="work-row__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z"/></svg></span>
+      </a>
+      <article class="work-row work-row--soon reveal">
+        <div><p class="work-row__meta">Details coming soon</p><h3>Joseon Time</h3></div>
+        <p>Case study in preparation.</p>
+        <span class="work-row__go" aria-hidden="true"><svg viewBox="0 0 16 16"><path d="M13.67 1.58H4a.75.75 0 0 0 0 1.5h7.86L1.8 13.14a.75.75 0 1 0 1.06 1.06L12.92 4.14V12a.75.75 0 0 0 1.5 0V2.33a.75.75 0 0 0-.75-.75z"/></svg></span>
+      </article>
+    </section>
+  </main>
 
   <footer class="site-footer">
     <div class="site-footer__inner">

@@ -1,0 +1,9 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="44" height="44" viewBox="0 0 44 44" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Sub/Tab Icon/Home">
+<mask id="path-1-inside-1_0_818" fill="white">
+<path d="M0 0H44V44H0V0Z"/>
+</mask>
+<path d="M0 0V2H44V0V-2H0V0Z" fill="#00305A" mask="url(#path-1-inside-1_0_818)"/>
+<path id="home" d="M11.5 20.875L22 10L36 24.5L32.5 21V35H32H26.5H25.5V34V27V25.5H19.5V27V33.5V35H18.5H12.5H11.5V34V20.875ZM11.5 20.875L10.5 22L8 24.8309L11.5 20.875Z" stroke-width="1.5" stroke-linejoin="round" stroke="#00305A"/>
+</g>
+</svg>

@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Korail Talk Redesign — Map Search Prototype</title>
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@600&family=Noto+Sans+KR:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+  <link rel="stylesheet" href="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.css" crossorigin="">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="device" id="device">
+    <!-- iOS status bar (Sub/System/Status Bar) — shown only inside the desktop phone frame -->
+    <div class="status-bar" aria-hidden="true">
+      <img class="status-bar__time" src="assets/icons/sb-time.svg" alt="" width="33" height="15">
+      <img class="status-bar__indicator" src="assets/icons/sb-indicator.svg" alt="" width="6" height="6">
+      <span class="status-bar__icons">
+        <img src="assets/icons/sb-signal.svg" alt="" width="20" height="14">
+        <img src="assets/icons/sb-wifi.svg" alt="" width="16" height="14">
+        <img src="assets/icons/sb-battery.svg" alt="" width="25" height="14">
+      </span>
+    </div>
+
+    <!-- 01 Home · ticket search -->
+    <section class="screen screen--home is-active" id="screen-home" aria-label="Home">
+      <header class="topbar topbar--home">
+        <div class="topbar__row">
+          <img src="assets/icons/top-left-1.svg" alt="" width="20" height="18">
+          <img src="assets/icons/top-left-2.svg" alt="" width="20" height="18">
+          <div class="topbar__logo" role="img" aria-label="KORAIL">
+            <span class="logo">
+              <img class="logo__base" src="assets/icons/logo-base.svg" alt="" width="87" height="14.551">
+              <span class="logo__g1"></span>
+              <span class="logo__g2"></span>
+            </span>
+          </div>
+          <img src="assets/icons/translate.svg" alt="" width="24" height="24">
+          <img src="assets/icons/menu.svg" alt="" width="22" height="22">
+        </div>
+      </header>
+
+      <main class="home">
+        <div class="card" aria-label="Book a Trip">
+          <div class="card__head">
+            <p class="card__title">Book a Trip</p>
+            <div class="card__head-right">
+              <button class="toggle" type="button" aria-pressed="false" disabled title="Not part of this prototype">
+                <span class="toggle__knob"><img src="assets/icons/toggle-knob.svg" alt="" width="36" height="36"></span>
+                <span class="toggle__label">Round-trip</span>
+              </button>
+              <img class="card__more" src="assets/icons/more.svg" alt="" width="44" height="44">
+            </div>
+          </div>
+
+          <div class="stations">
+            <div class="stations__col">
+              <p class="stations__label">From</p>
+              <button class="station-name" type="button" id="btn-from" data-target="from">
+                <span class="station-name__text" data-placeholder="Departure">Departure</span>
+              </button>
+            </div>
+            <div class="stations__mid">
+              <img src="assets/icons/swap-pill.svg" alt="" width="60" height="28">
+              <button class="swap" type="button" id="btn-swap" aria-label="Swap departure and arrival">
+                <img src="assets/icons/swap-arrows.svg" alt="" width="32" height="32">
+              </button>
+            </div>
+            <div class="stations__col">
+              <p class="stations__label">To</p>
+              <button class="station-name" type="button" id="btn-to" data-target="to">
+                <span class="station-name__text" data-placeholder="Arrival">Arrival</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="conditions">
+            <div class="cond">
+              <p class="cond__label">When</p>
+              <div class="cond__row">
+                <span class="cond__value"><img src="assets/icons/calendar.svg" alt="" width="18" height="18"><span class="cond__date" id="trip-date">Tue 16 Sep, 06:30</span></span>
+                <img src="assets/icons/arrow-right.svg" alt="" width="15" height="15">
+              </div>
+            </div>
+            <div class="cond">
+              <p class="cond__label">Return</p>
+              <div class="cond__row">
+                <span class="cond__value"><img src="assets/icons/add-circle.svg" alt="" width="18" height="18">Add Return</span>
+                <img src="assets/icons/arrow-right.svg" alt="" width="15" height="15">
+              </div>
+            </div>
+            <div class="cond">
+              <p class="cond__label">Passengers</p>
+              <div class="cond__row">
+                <span class="cond__value"><img src="assets/icons/person.svg" alt="" width="18" height="18">Select Passengers</span>
+                <img src="assets/icons/arrow-right.svg" alt="" width="15" height="15">
+              </div>
+            </div>
+          </div>
+
+          <button class="card__cta" type="button" id="btn-find">Find Ticket</button>
+        </div>
+
+        <section class="services" aria-labelledby="svc-title">
+          <p class="services__title" id="svc-title">How about this service?</p>
+          <div class="services__grid">
+            <span class="svc"><img src="assets/icons/svc-directions.svg" alt="" width="24" height="24">Directions</span>
+            <span class="svc"><img src="assets/icons/svc-train-location.svg" alt="" width="26" height="26">Train Location</span>
+            <span class="svc"><img src="assets/icons/svc-airport-bus.svg" alt="" width="26" height="26">Airport Bus</span>
+            <span class="svc"><img src="assets/icons/svc-delivery.svg" alt="" width="15" height="24">Delivery</span>
+            <span class="svc"><img src="assets/icons/svc-rental-car.svg" alt="" width="28" height="28">Rental Car</span>
+            <span class="svc"><img src="assets/icons/svc-taxi.svg" alt="" width="27" height="28">Tourist Taxi</span>
+          </div>
+        </section>
+      </main>
+
+      <nav class="tabbar" aria-label="Main">
+        <span class="tab is-selected"><img src="assets/icons/tab-home-selected.svg" alt="" width="44" height="44">Home</span>
+        <span class="tab"><span class="tab__icon"><img src="assets/icons/tab-benefits.svg" alt="" width="28" height="28"></span>Benefits</span>
+        <span class="tab"><span class="tab__icon"><img src="assets/icons/tab-passes.svg" alt="" width="21" height="27"></span>Passes</span>
+        <span class="tab"><span class="tab__icon"><img src="assets/icons/tab-tickets.svg" alt="" width="28.5" height="21.875"></span>My Tickets</span>
+      </nav>
+    </section>
+
+    <!-- 02 Station search · map -->
+    <section class="screen screen--map" id="screen-map" aria-label="Map Search" aria-hidden="true">
+      <header class="topbar topbar--map">
+        <div class="topbar__row">
+          <button class="topbar__back" type="button" id="btn-back" aria-label="Back">
+            <svg width="12" height="20" viewBox="0 0 12 20" aria-hidden="true"><path d="M10 2 2 10l8 8" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <p class="topbar__title" id="map-title">Map Search</p>
+          <img src="assets/icons/menu-white.svg" alt="" width="22" height="22">
+        </div>
+      </header>
+
+      <div class="map" id="map" aria-label="Map"></div>
+      <p class="toast" id="toast" role="status" aria-live="polite"></p>
+
+      <!-- Station/Station Search sheet -->
+      <div class="sheet is-collapsed" id="sheet">
+        <button class="sheet__handle" type="button" id="sheet-handle" aria-label="Expand or collapse the list"><span></span></button>
+        <form class="search" id="search-form" role="search" autocomplete="off">
+          <span class="search__left">
+            <img src="assets/icons/search.svg" alt="" width="24" height="24">
+            <label class="sr-only" for="search-input">Search a station or attraction</label>
+            <input class="search__input" id="search-input" type="search" enterkeyhint="search" placeholder="Enter a station or attraction">
+          </span>
+          <span class="search__right">
+            <span class="search__icon" title="Voice search is not part of this prototype">
+              <span class="mic"><img src="assets/icons/mic.svg" alt="" width="24" height="24"><img class="mic__g" src="assets/icons/mic-group.svg" alt="" width="14" height="19.2"></span>
+            </span>
+            <button class="search__icon search__map" type="button" id="btn-map-only" aria-label="Show map">
+              <img src="assets/icons/map.svg" alt="" width="24" height="24">
+            </button>
+          </span>
+        </form>
+
+        <div class="tags" role="tablist" aria-label="Station lists">
+          <button class="tag is-active" role="tab" type="button" data-tab="nearby" aria-selected="true">Nearby</button>
+          <button class="tag" role="tab" type="button" data-tab="recent" aria-selected="false">recent</button>
+          <button class="tag" role="tab" type="button" data-tab="favorite" aria-selected="false">favorite</button>
+          <button class="tag" role="tab" type="button" data-tab="major" aria-selected="false">major</button>
+          <button class="tag" role="tab" type="button" data-tab="line" aria-selected="false">railway line</button>
+        </div>
+
+        <button class="my-location" type="button" id="btn-my-location">
+          <img src="assets/icons/crosshair.svg" alt="" width="24" height="24">My location
+        </button>
+        <img class="sheet__divider" src="assets/icons/divider.svg" alt="" width="350" height="1">
+
+        <ul class="list" id="list" aria-live="polite"></ul>
+      </div>
+
+      <!-- Station info card (Figma overlay 795:28576 is empty — designed here from the sheet's own styles) -->
+      <div class="station-card" id="station-card" role="dialog" aria-modal="false" aria-labelledby="sc-name" hidden>
+        <div class="station-card__head">
+          <span class="station-card__badge"><img src="assets/icons/train-white.svg" alt="" width="20" height="20"></span>
+          <div>
+            <p class="station-card__name" id="sc-name"></p>
+            <p class="station-card__sub" id="sc-sub"></p>
+          </div>
+          <button class="station-card__fav" type="button" id="sc-fav" aria-pressed="false" aria-label="Add to favorites">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 17.3-6.2 3.7 1.6-7L2 9.2l7.1-.6L12 2l2.9 6.6 7.1.6-5.4 4.8 1.6 7z" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+          </button>
+        </div>
+        <p class="station-card__dist" id="sc-dist"></p>
+        <button class="station-card__cta" type="button" id="sc-select">Set as Departure</button>
+      </div>
+
+      <!-- 02-01 Location consent -->
+      <div class="consent" id="consent" hidden>
+        <div class="consent__dim"></div>
+        <div class="consent__panel" role="dialog" aria-modal="true" aria-labelledby="consent-title">
+          <div class="consent__hero">
+            <span class="consent__icon"><img src="assets/icons/crosshair-white.svg" alt="" width="45" height="45"></span>
+            <h2 class="consent__title" id="consent-title">Enable Location Services</h2>
+            <p class="consent__text">To find nearby stations and provide<br>accurate directions</p>
+          </div>
+          <div class="consent__body">
+            <ul class="consent__list">
+              <li><span class="consent__li-icon"><img src="assets/icons/perm-pin.svg" alt="" width="16" height="16"></span><span><b>Find Nearby Stations</b><small>Discover stations close to you</small></span></li>
+              <li><span class="consent__li-icon"><img src="assets/icons/perm-nav.svg" alt="" width="16" height="16"></span><span><b>Get Directions</b><small>Navigate from your current location</small></span></li>
+            </ul>
+            <div class="consent__btns">
+              <button class="btn btn--primary" type="button" id="btn-allow">Allow Location Access</button>
+              <button class="btn btn--ghost" type="button" id="btn-notnow">Not Now</button>
+            </div>
+            <p class="consent__note">Your location data is only used for this session<br>and is not stored or shared</p>
+          </div>
+        </div>
+      </div>
+      <div class="loading-dim" id="loading-dim" hidden></div>
+    </section>
+
+    <div class="home-indicator" aria-hidden="true"></div>
+  </div>
+
+  <p class="credit">Prototype of the Korail Talk redesign by Sky Yoo · Map © OpenFreeMap, OpenMapTiles, OpenStreetMap contributors · Search by Nominatim</p>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script src="https://unpkg.com/maplibre-gl@5.6.0/dist/maplibre-gl.js" crossorigin=""></script>
+  <script src="https://unpkg.com/@maplibre/maplibre-gl-leaflet@0.1.3/leaflet-maplibre-gl.js" crossorigin=""></script>
+  <script src="data/stations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
